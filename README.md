@@ -1,4 +1,5 @@
 # Selenium + Java + TestNG Automation Framework
+![Extent Report](report.png)
 
 Test automation framework for [SauceDemo](https://www.saucedemo.com) (a public practice e-commerce site).
 
